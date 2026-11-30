@@ -1,19 +1,10 @@
 # موقع الصفا — React + Supabase (جاهز لـ GitHub و Vercel)
 
 ```
-alsafa-react/
-├── index.html          صفحة البداية
-├── package.json        المكتبات وأوامر التشغيل
-├── vite.config.js      إعداد Vite
-├── supabase.sql        جداول قاعدة البيانات والصلاحيات (شغّله مرة واحدة)
-├── .env.example        مثال لمتغيرات الاتصال (انسخه لـ .env)
-├── .gitignore
-└── src/
-    ├── main.jsx        نقطة التشغيل
-    ├── App.jsx         المتجر (الأقسام، السلة، المفضلة، المقارنة، الأخبار)
-    ├── Admin.jsx       لوحة الإدارة وتسجيل الدخول
-    ├── lib.js          الاتصال بـ Supabase والنصوص الإنجليزية
-    └── styles.css      التصميم
+كل الملفات في مكان واحد (من غير فولدرات):
+index.html  package.json  package-lock.json  vite.config.js
+main.jsx  App.jsx  Admin.jsx  lib.js  styles.css
+supabase.sql  README.md  .env.example  .gitignore
 ```
 
 ## 1) إعداد Supabase (مرة واحدة)
